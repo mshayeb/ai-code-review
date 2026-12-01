@@ -1,0 +1,13 @@
+project_id          = "example-review-pilot"
+billing_account     = "000000-000000-000000"
+evidence_bucket_name = "example-review-pilot-evidence"
+
+github_owner_id      = "12345678"
+github_repository_id = "23456789"
+github_workflow_ref  = "example-org/example-repo/.github/workflows/review.yml@refs/heads/main"
+
+review_invokers = ["group:reviewers@example.org"]
+images          = {}
+
+# After publishing application images, replace images with keys api,
+# orchestrator, and verifier. Each value must end in @sha256:<digest>.
